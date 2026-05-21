@@ -1,1 +1,1 @@
-docker run --rm -it -v $(pwd):/data sqlite-italia
+docker run --rm -it -v "$(PWD):/data" sqlite-italia
